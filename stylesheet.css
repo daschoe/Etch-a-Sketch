@@ -1,10 +1,15 @@
+body{
+    display: flex;
+    justify-content: center;
+    background-color: burlywood;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+
 .pixel{
-    background-color: bisque;
-    border: 1px rgb(153, 153, 153) solid;
-    min-width: 16px;
-    max-width: 16px;
-    min-height: 16px;
-    max-height: 16px;
+    background-color: rgb(255, 255, 255);
+    width: 16px;
+    height: 16px;
     flex-grow: 1;
     flex-shrink: 1;
     flex-basis: 16px;
@@ -12,7 +17,8 @@
 }
 
 #sketchpad{
-    background-color: burlywood;
+    align-self: center;
+    background-color: rgb(255, 255, 255);
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
@@ -21,5 +27,15 @@
     align-content: center;
     margin: 50px;
     padding: 50px;
-    width: 870px;
+}
+
+#reset{
+    flex-grow: 0;
+    flex-shrink: 0;
+    flex-basis: 0;
+    background-color: slategrey;
+    color: white;
+    padding: 5px;
+    margin: 10px;
+    font-size: x-large;
 }
