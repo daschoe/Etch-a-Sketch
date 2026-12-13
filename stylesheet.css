@@ -1,0 +1,25 @@
+.pixel{
+    background-color: bisque;
+    border: 1px rgb(153, 153, 153) solid;
+    min-width: 16px;
+    max-width: 16px;
+    min-height: 16px;
+    max-height: 16px;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 16px;
+
+}
+
+#sketchpad{
+    background-color: burlywood;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    margin: 50px;
+    padding: 50px;
+    width: 870px;
+}
